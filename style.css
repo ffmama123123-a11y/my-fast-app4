@@ -1,0 +1,57 @@
+body{
+  margin: auto;
+  padding: 5%;
+  padding-top: 2%;
+  background:url(1.jpg);
+  background: repeat px;
+}
+#r3{
+  margin:auto;
+  padding: auto;
+  text-align: center;
+}
+
+
+    .n {
+      margin-top: 10px;
+      margin: 2%;
+      padding: 9px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: #8eb3a6;
+      
+    }
+
+   
+
+
+#p3,#p4,#p5,#p6{  width: 35px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: #8eb3a6;
+}
+
+.n:hover {
+  transform: scale(1.08);  /* শুধু যেটাতে hover করবে সেটাই বড় হবে */
+}
+.n:active {
+  transform: scale(1.02);  /* শুধু যেটাতে active করবে সেটাই small হবে */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
